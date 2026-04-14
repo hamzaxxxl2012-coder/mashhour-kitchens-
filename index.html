@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Mashhour Kitchens</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* hero section */
+.hero{
+height:60vh;
+background:url("91.PNG") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+color:rgb(255, 255, 255);
+text-align:center;
+}
+
+/* whatsapp floating */
+.whatsapp{
+position:fixed;
+bottom:20px;
+left:20px;
+z-index:999;
+}
+
+/* hover effect */
+.card:hover{
+transform:scale(1.05);
+transition:0.3s;
+}
+
+</style>
+
+</head>
+
+<body class="bg-lghit">
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+
+<img src="M.png" width="50">
+
+<a class="navbar-brand ms-3">Mashhour Kitchens</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+
+<ul class="navbar-nav ms-auto">
+
+
+
+<li class="nav-item">
+<a class="nav-link" href="kitchens.html">المطابخ</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="windows.html">الشبابيك</a>
+</li>
+
+
+
+    <li class="nav-item">
+        <a class="nav-link" href="path.html">وحدات الحمام</a>
+        </li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+
+<!-- Hero Section -->
+<div class="hero d-flex align-items-center justify-content-center text-center" 
+     style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('95.PNG') no-repeat center center; background-size: cover; min-height: 500px; color: white;">
+    
+    <div>
+        <h1 class="display-4">Mashhour Kitchens</h1>
+        <p>أفضل تصميمات المطابخ والشبابيك الحديثة</p>
+        <a href="kitchens.html" class="btn btn-warning btn-lg">عرض الأعمال</a>
+    </div>
+    
+</div>
+
+
+<!-- افتح الصف هنا -->
+<div class="row mt-5">
+
+    <!-- الكارت الأول -->
+    <div class="col-md-4">
+        <div class="card shadow">
+            <img src="55.jpeg" class="card-img-top">
+            <div class="card-body">
+                <h5>مطابخ حديثه</h5>
+                <p>تصميم وتنفيذاحدث المطابخ العصريه
+                </p>
+                <a href="kitchens.html" class="btn btn-dark">عرض</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- الكارت الثاني -->
+    <div class="col-md-4">
+        <div class="card shadow">
+            <img src="97.jpg" class="card-img-top">
+            <div class="card-body">
+                <h5>شبابيك حديثة</h5>
+                <p>شبابيك بجودة عالية وتصميم مميز</p>
+                <a href="windows.html" class="btn btn-dark">عرض</a>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- الكارت الثاني -->
+    <div class="col-md-4">
+        <div class="card shadow">
+            <img src="101.jpeg" class="card-img-top">
+            <div class="card-body">
+                <h5>وحدات حمام عصريه</h5>
+                <p>التصميم و التنفيذ على رغبتك</p>
+                <a href="path.html" class="btn btn-dark">عرض</a>
+            </div>
+        </div>
+    </div>
+
+</div> <!-- اغلق الصف هنا -->
+
+
+
+
+<!-- 1. تنسيق الـ CSS (ضعه في جزء الـ <style> عندك) -->
+<style>
+    .slider-box {
+        width: 75%; /* العرض على الكمبيوتر */
+        margin: 30px auto;
+        border: 2px solid #ddd;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .slider-box img {
+        width: 100%;
+        height: 450px; /* الارتفاع على الكمبيوتر */
+        object-fit: cover;
+        display: block;
+        transition: opacity 0.5s ease-in-out;
+    }
+
+    /* تعديل للموبايل فقط */
+    @media (max-width: 768px) {
+        .slider-box {
+            width: 95%; /* يكبر العرض على الموبايل ليملأ الشاشة */
+        }
+        .slider-box img {
+            height: 250px; /* يقل الارتفاع على الموبايل ليناسب العين */
+        }
+    }
+</style>
+
+<!-- 2. هيكل الـ HTML (ضعه في المكان الذي تريد ظهور الصور فيه) -->
+<div class="slider-box">
+    <img src="35.jpeg" id="kitchenSlider" alt="Ahmed Mashhour Kitchens">
+</div>
+
+<!-- 3. كود الـ JavaScript (ضعه قبل إغلاق علامة </body>) -->
+<script>
+    (function() {
+        const myImages = ["35.jpeg", "55.jpeg", "2.jpeg", "69.jpeg", "15.jpeg", "20.jpeg", "60.jpeg"];
+        let currentPos = 0;
+        const sliderImg = document.getElementById('kitchenSlider');
+
+        function rotateImages() {
+            currentPos = (currentPos + 1) % myImages.length;
+            
+            // تأثير انتقال ناعم
+            sliderImg.style.opacity = '0.8';
+            setTimeout(() => {
+                sliderImg.src = myImages[currentPos];
+                sliderImg.style.opacity = '1';
+            }, 300);
+        }
+
+        // تبديل كل 4 ثواني
+        setInterval(rotateImages, 4000);
+    })();
+</script>
+
+<a href="https://www.facebook.com/share/p/1Dib6DdsNj/"
+target="_blank"
+class="btn btn-primary position-fixed"
+style="bottom: 100px; left: 20px; z-index: 1000; border-radius: 7px; padding: 17px 37px; font-size: 22px;  ">
+<i class="fab fa-facebook-f "></i>facebook
+</a>
+
+<a href="https://wa.me/201091991446" target="_blank" class="whatsapp btn btn-success btn-lg rounded">
+
+   تواصل معنا <img src="96.jpg" width="50" height="50" alt="">
+
+</a>
+
+
+<script src="https://jsdelivr.net"></script>
+
+</body>
+</html>
